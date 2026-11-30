@@ -1,5 +1,6 @@
-![Dark stone arches opening onto daylight](./profile-banner.jpg)
+<picture>
+  <source media="(max-width: 600px)" srcset="./vijecnica-m.svg">
+  <img src="./vijecnica.svg" alt="Arm1n, web developer. Vijećnica and the Miljacka in Sarajevo, drawn in ASCII." width="100%">
+</picture>
 
-# arum1n
-
-I build web apps and prototype interfaces. I like getting an idea into the browser early, then refining the layout and interactions once there’s something to try.
+You're still here. Most people leave before the page loads.
